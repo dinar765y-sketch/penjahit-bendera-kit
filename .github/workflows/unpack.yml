@@ -27,6 +27,8 @@ jobs:
           git add -A
           git reset -q .github/workflows/render-penjahit-bendera.yml 2>/dev/null || true
           git checkout -- .github/workflows/render-penjahit-bendera.yml 2>/dev/null || true
+          git reset -q .github/workflows/penjahit-bendera-unpack.yml 2>/dev/null || true
+          rm -f .github/workflows/penjahit-bendera-unpack.yml
           git status --short | head -100
           git commit -m "Penjahit Bendera KIT v1 (26_penjahit_bendera)" || echo "nothing to commit"
           git push
